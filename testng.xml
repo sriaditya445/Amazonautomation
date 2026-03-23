@@ -1,0 +1,13 @@
+<suite name="Automation Suite">
+
+    <listeners>
+        <listener class-name="utils.BugasuraExecutionListener"/>
+    </listeners>
+
+    <test name="Demo Tests">
+        <classes>
+            <class name="PageObjects.DemoTest"/>
+        </classes>
+    </test>
+
+</suite>
